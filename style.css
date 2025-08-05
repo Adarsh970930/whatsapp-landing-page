@@ -1,0 +1,99 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    height:100vh;
+    width:100vw;
+    
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.nav-bar{
+    background-color: #fff;
+    
+    
+    border-bottom: rgb(242, 241, 197) solid 1px;
+    height:10%;
+    width:100%;
+   
+    display: flex;
+    justify-content: space-between;
+    position: sti;
+}
+.logo{
+    height:100%;
+    width:20%;
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.features{
+    height:100%;
+    width:50%;
+
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+
+}
+.action{
+    height:100%;
+    width:20%;
+   
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.login{
+    height:50%;
+    width:40%;
+    border:solid black 2px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+
+
+}
+.download{
+    height:50%;
+    width:40%;
+    border:solid black 2px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: lightgreen;
+    
+
+
+}
+.container-image{
+    height:90%;
+    width:100%;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    
+
+}
+#wtsp-img{
+    height:80%;
+    width:100%;
+    border-radius:20px;
+    
+}
